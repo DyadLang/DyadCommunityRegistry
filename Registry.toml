@@ -4,4 +4,5 @@ repo = "https://github.com/DyadLang/DyadCommunityRegistry"
 description = "An open community registry for Dyad-related packages"
 
 [packages]
+7a4e8c12-9b3f-4c21-a8d0-195e74f6b201 = { name = "DyadZeroToHero", path = "D/DyadZeroToHero" }
 8c5872ae-171c-4c52-b73c-5e25d4616bb7 = { name = "SpacePowerWorkshop", path = "S/SpacePowerWorkshop" }
